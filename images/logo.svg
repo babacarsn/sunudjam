@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" class="logo-svg">
+  <circle cx="28" cy="28" r="26" fill="#1E8A5F"/>
+  <path d="M28 12c7 3.5 12 8.5 12 15 0 6.5-5 11.5-12 14-7-2.5-12-7.5-12-14 0-6.5 5-11.5 12-15z" fill="#EAF7F0"/>
+  <path d="M28 21v14M21 28h14" stroke="#1E8A5F" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="62" y="25" font-family="Poppins, sans-serif" font-size="20" font-weight="700" fill="#1E8A5F">SUNU</text>
+  <text x="62" y="45" font-family="Poppins, sans-serif" font-size="20" font-weight="600" fill="#2BA9C2">DJAM</text>
+</svg>

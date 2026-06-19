@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===== SEO : Meta Title & Description ===== -->
+  <title>SUNU DJAM — Santé & Bien-être pour toute la famille</title>
+  <meta name="description" content="SUNU DJAM est votre plateforme santé et bien-être : médecine générale, nutrition, psychologie, sport, prévention et suivi personnalisé pour vous et votre famille.">
+  <meta name="keywords" content="santé, bien-être, médecine, nutrition, psychologie, sport, prévention, Sénégal, SUNU DJAM">
+  <meta name="author" content="SUNU DJAM">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="SUNU DJAM — Santé & Bien-être pour toute la famille">
+  <meta property="og:description" content="Médecine générale, nutrition, psychologie, sport et prévention : prenez soin de votre santé avec SUNU DJAM.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/logo.svg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+  <!-- Google Fonts : Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Feuilles de style -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       BOUTON D'ACCESSIBILITÉ : aller directement au contenu
+  ========================================================== -->
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+  <!-- =========================================================
+       HEADER
+  ========================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a href="#accueil" class="logo" aria-label="SUNU DJAM, retour à l'accueil">
+        <img src="images/logo.svg" alt="Logo SUNU DJAM" class="logo-img">
+      </a>
+
+      <!-- Navigation principale -->
+      <nav class="nav-menu" id="navMenu" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#accueil" class="nav-link active-link">Accueil</a></li>
+          <li><a href="#apropos" class="nav-link">À propos</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#articles" class="nav-link">Articles</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary nav-cta">Prendre rendez-vous</a>
+      </nav>
+
+      <!-- Actions à droite : mode sombre + hamburger -->
+      <div class="header-actions">
+        <button id="darkModeToggle" class="icon-btn" type="button" aria-label="Activer le mode sombre" title="Mode sombre">
+          <svg class="icon-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1 12h3M20 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+          <svg class="icon-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+        </button>
+
+        <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- =========================================================
+         HERO SECTION
+    ========================================================== -->
+    <section class="hero" id="accueil">
+      <div class="container hero-inner">
+
+        <div class="hero-text">
+          <span class="eyebrow">Votre santé, notre priorité</span>
+          <h1 class="hero-title">Prenez soin de votre <span class="text-accent">santé</span> et de votre <span class="text-accent-blue">bien-être</span>, sereinement.</h1>
+          <p class="hero-subtitle">
+            SUNU DJAM accompagne vous et votre famille au quotidien : consultations, nutrition,
+            soutien psychologique, sport et prévention. Une équipe à l'écoute, proche de vous.
+          </p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary btn-lg">Prendre rendez-vous</a>
+            <a href="#services" class="btn btn-outline btn-lg">Découvrir nos services</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>12 000+</strong>
+              <span>Patients accompagnés</span>
+            </div>
+            <div class="hero-stat">
+              <strong>40+</strong>
+              <span>Professionnels de santé</span>
+            </div>
+            <div class="hero-stat">
+              <strong>4.9/5</strong>
+              <span>Satisfaction patients</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image" aria-hidden="false">
+          <div class="hero-image-blob"></div>
+          <img src="images/hero-illustration.svg" alt="Illustration d'une équipe médicale accompagnant une famille" class="hero-illustration">
+          <div class="floating-card floating-card-1">
+            <span class="dot dot-green"></span> Rendez-vous confirmé
+          </div>
+          <div class="floating-card floating-card-2">
+            ❤️ Suivi personnalisé
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Vague décorative en bas du hero -->
+      <div class="wave-divider">
+        <svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,40 C360,100 1080,0 1440,50 L1440,100 L0,100 Z"></path></svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         À PROPOS / POURQUOI CHOISIR SUNU DJAM
+    ========================================================== -->
+    <section class="section why-us" id="apropos">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Pourquoi choisir SUNU DJAM</span>
+          <h2>Une santé accompagnée avec exigence et humanité</h2>
+          <p class="section-subtitle">
+            Depuis sa création, SUNU DJAM place l'écoute et la confiance au cœur de chaque
+            accompagnement, pour des soins accessibles à toute la famille.
+          </p>
+        </div>
+
+        <div class="why-grid">
+
+          <article class="why-card">
+            <div class="why-icon" style="background:#E6F4ED;">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E8A5F" stroke-width="2"><path d="M9 12l2 2 4-4M12 3l8 4v5c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V7l8-4z"/></svg>
+            </div>
+            <h3>Professionnalisme</h3>
+            <p>Une équipe de médecins, nutritionnistes et psychologues qualifiés et régulièrement formés.</p>
+          </article>
+
+          <article class="why-card">
+            <div class="why-icon" style="background:#E8F2FA;">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2BA9C2" stroke-width="2"><path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11z"/></svg>
+            </div>
+            <h3>Confidentialité</h3>
+            <p>Vos données et échanges médicaux restent strictement protégés, en toute confiance.</p>
+          </article>
+
+          <article class="why-card">
+            <div class="why-icon" style="background:#FBEFEF;">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D9667A" stroke-width="2"><path d="M21 12c0 4-4.5 7-9 9-4.5-2-9-5-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3z"/></svg>
+            </div>
+            <h3>Écoute</h3>
+            <p>Chaque patient est entendu et accompagné selon ses besoins réels, sans jugement.</p>
+          </article>
+
+          <article class="why-card">
+            <div class="why-icon" style="background:#FFF6E2;">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C98A2E" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <h3>Prévention</h3>
+            <p>Des bilans réguliers et des conseils adaptés pour anticiper plutôt que guérir.</p>
+          </article>
+
+          <article class="why-card">
+            <div class="why-icon" style="background:#E6F4ED;">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E8A5F" stroke-width="2"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg>
+            </div>
+            <h3>Suivi personnalisé</h3>
+            <p>Un parcours de soin adapté à votre rythme, vos antécédents et vos objectifs.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         NOS SERVICES
+    ========================================================== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Nos services</span>
+          <h2>Des soins complets, pensés pour toute la famille</h2>
+          <p class="section-subtitle">Du suivi médical classique à l'accompagnement bien-être, retrouvez tous nos services en un seul endroit.</p>
+        </div>
+
+        <div class="services-grid">
+
+          <!-- Carte service 1 -->
+          <article class="service-card">
+            <div class="service-img">
+              <img src="https://loremflickr.com/600/400/doctor,stethoscope" alt="Médecin examinant un patient" loading="lazy">
+              <span class="service-icon">🩺</span>
+            </div>
+            <div class="service-content">
+              <h3>Médecine générale</h3>
+              <p>Consultations, diagnostics et orientations adaptées pour toute la famille, à chaque étape de la vie.</p>
+              <a href="#contact" class="btn btn-text">Prendre rendez-vous →</a>
+            </div>
+          </article>
+
+          <!-- Carte service 2 -->
+          <article class="service-card">
+            <div class="service-img">
+              <img src="https://loremflickr.com/600/400/healthyfood,fruits" alt="Plat équilibré et coloré" loading="lazy">
+              <span class="service-icon">🥗</span>
+            </div>
+            <div class="service-content">
+              <h3>Nutrition</h3>
+              <p>Des plans alimentaires personnalisés pour mieux manger, prendre soin de votre corps durablement.</p>
+              <a href="#contact" class="btn btn-text">Prendre rendez-vous →</a>
+            </div>
+          </article>
+
+          <!-- Carte service 3 -->
+          <article class="service-card">
+            <div class="service-img">
+              <img src="https://loremflickr.com/600/400/therapy,conversation" alt="Séance d'accompagnement psychologique" loading="lazy">
+              <span class="service-icon">🧠</span>
+            </div>
+            <div class="service-content">
+              <h3>Psychologie</h3>
+              <p>Un espace d'écoute bienveillant pour gérer le stress, l'anxiété et les épreuves de la vie.</p>
+              <a href="#contact" class="btn btn-text">Prendre rendez-vous →</a>
+            </div>
+          </article>
+
+          <!-- Carte service 4 -->
+          <article class="service-card">
+            <div class="service-img">
+              <img src="https://loremflickr.com/600/400/sport,fitness,africa" alt="Personnes pratiquant une activité sportive" loading="lazy">
+              <span class="service-icon">🏃</span>
+            </div>
+            <div class="service-content">
+              <h3>Sport</h3>
+              <p>Des programmes d'activité physique adaptés à votre niveau pour rester en forme durablement.</p>
+              <a href="#contact" class="btn btn-text">Prendre rendez-vous →</a>
+            </div>
+          </article>
+
+          <!-- Carte service 5 -->
+          <article class="service-card">
+            <div class="service-img">
+              <img src="https://loremflickr.com/600/400/wellness,relaxation" alt="Moment de relaxation et bien-être" loading="lazy">
+              <span class="service-icon">🌿</span>
+            </div>
+            <div class="service-content">
+              <h3>Bien-être</h3>
+              <p>Relaxation, gestion du sommeil et des émotions pour retrouver équilibre et sérénité.</p>
+              <a href="#contact" class="btn btn-text">Prendre rendez-vous →</a>
+            </div>
+          </article>
+
+          <!-- Carte service 6 -->
+          <article class="service-card">
+            <div class="service-img">
+              <img src="https://loremflickr.com/600/400/checkup,medical" alt="Bilan de santé préventif" loading="lazy">
+              <span class="service-icon">🛡️</span>
+            </div>
+            <div class="service-content">
+              <h3>Prévention</h3>
+              <p>Bilans de santé réguliers et dépistages pour agir avant l'apparition des complications.</p>
+              <a href="#contact" class="btn btn-text">Prendre rendez-vous →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ARTICLES SANTÉ
+    ========================================================== -->
+    <section class="section articles" id="articles">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Articles santé</span>
+          <h2>Conseils et actualités pour votre santé</h2>
+          <p class="section-subtitle">Des articles rédigés et validés par notre équipe médicale, pour mieux comprendre votre santé.</p>
+        </div>
+
+        <!-- Barre de recherche -->
+        <div class="article-search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input type="text" id="articleSearchInput" placeholder="Rechercher un article (ex : sommeil, nutrition, stress...)" aria-label="Rechercher un article">
+        </div>
+        <p class="no-results-msg" id="noResultsMsg" hidden>Aucun article ne correspond à votre recherche.</p>
+
+        <div class="articles-grid" id="articlesGrid">
+
+          <article class="article-card" data-title="comment bien dormir conseils sommeil" data-category="bien-être">
+            <div class="article-img">
+              <img src="https://loremflickr.com/500/320/sleep,bedroom" alt="Personne se reposant dans un lit confortable" loading="lazy">
+              <span class="article-tag">Bien-être</span>
+            </div>
+            <div class="article-content">
+              <h3>Comment bien dormir : 7 conseils simples</h3>
+              <p>Découvrez les habitudes à adopter pour améliorer durablement la qualité de votre sommeil.</p>
+              <a href="#" class="btn btn-text">Lire →</a>
+            </div>
+          </article>
+
+          <article class="article-card" data-title="alimentation equilibree nutrition manger sain" data-category="nutrition">
+            <div class="article-img">
+              <img src="https://loremflickr.com/500/320/vegetables,salad" alt="Légumes frais sur une table" loading="lazy">
+              <span class="article-tag">Nutrition</span>
+            </div>
+            <div class="article-content">
+              <h3>Les bases d'une alimentation équilibrée</h3>
+              <p>Nos nutritionnistes vous expliquent comment composer des repas sains au quotidien.</p>
+              <a href="#" class="btn btn-text">Lire →</a>
+            </div>
+          </article>
+
+          <article class="article-card" data-title="gerer le stress anxiete psychologie" data-category="psychologie">
+            <div class="article-img">
+              <img src="https://loremflickr.com/500/320/meditation,calm" alt="Personne en pleine méditation" loading="lazy">
+              <span class="article-tag">Psychologie</span>
+            </div>
+            <div class="article-content">
+              <h3>5 techniques pour mieux gérer le stress</h3>
+              <p>Des exercices simples à pratiquer chez soi pour apaiser l'esprit au quotidien.</p>
+              <a href="#" class="btn btn-text">Lire →</a>
+            </div>
+          </article>
+
+          <article class="article-card" data-title="activite physique sport bouger forme" data-category="sport">
+            <div class="article-img">
+              <img src="https://loremflickr.com/500/320/running,exercise" alt="Personne pratiquant la course à pied" loading="lazy">
+              <span class="article-tag">Sport</span>
+            </div>
+            <div class="article-content">
+              <h3>Pourquoi bouger 30 minutes par jour change tout</h3>
+              <p>L'activité physique régulière améliore le sommeil, l'humeur et la santé cardiovasculaire.</p>
+              <a href="#" class="btn btn-text">Lire →</a>
+            </div>
+          </article>
+
+          <article class="article-card" data-title="prevention depistage bilan sante" data-category="prévention">
+            <div class="article-img">
+              <img src="https://loremflickr.com/500/320/medicalcheck,doctor" alt="Bilan de santé en cabinet médical" loading="lazy">
+              <span class="article-tag">Prévention</span>
+            </div>
+            <div class="article-content">
+              <h3>Bilan de santé : à quelle fréquence le faire ?</h3>
+              <p>Nos conseils pour savoir quand consulter et quels dépistages privilégier selon votre âge.</p>
+              <a href="#" class="btn btn-text">Lire →</a>
+            </div>
+          </article>
+
+          <article class="article-card" data-title="hydratation boire eau sante" data-category="nutrition">
+            <div class="article-img">
+              <img src="https://loremflickr.com/500/320/water,hydration" alt="Verre d'eau fraîche" loading="lazy">
+              <span class="article-tag">Nutrition</span>
+            </div>
+            <div class="article-content">
+              <h3>L'hydratation, ce réflexe trop souvent oublié</h3>
+              <p>Pourquoi boire suffisamment d'eau chaque jour est essentiel pour votre organisme.</p>
+              <a href="#" class="btn btn-text">Lire →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         NUTRITION
+    ========================================================== -->
+    <section class="section nutrition" id="nutrition">
+      <div class="container nutrition-inner">
+
+        <div class="nutrition-image">
+          <img src="https://loremflickr.com/600/700/healthyfood,family,africa" alt="Famille préparant un repas sain" loading="lazy">
+        </div>
+
+        <div class="nutrition-content">
+          <span class="eyebrow">Nutrition</span>
+          <h2>Mangez mieux, vivez mieux</h2>
+          <p class="section-subtitle">
+            Une bonne alimentation est la base d'une santé durable. Voici nos recommandations
+            essentielles pour toute la famille.
+          </p>
+
+          <div class="nutrition-grid">
+            <div class="nutrition-item">
+              <span class="nutrition-icon">🥦</span>
+              <div>
+                <h4>Conseils alimentaires</h4>
+                <p>Privilégiez des repas variés, riches en légumes, fibres et protéines de qualité.</p>
+              </div>
+            </div>
+            <div class="nutrition-item">
+              <span class="nutrition-icon">🍎</span>
+              <div>
+                <h4>Aliments sains</h4>
+                <p>Fruits frais, céréales complètes, légumineuses : misez sur des produits peu transformés.</p>
+              </div>
+            </div>
+            <div class="nutrition-item">
+              <span class="nutrition-icon">💧</span>
+              <div>
+                <h4>Hydratation</h4>
+                <p>Buvez au moins 1,5 à 2 litres d'eau par jour pour soutenir votre organisme.</p>
+              </div>
+            </div>
+            <div class="nutrition-item">
+              <span class="nutrition-icon">🍲</span>
+              <div>
+                <h4>Recettes simples</h4>
+                <p>Salade de mil aux légumes, poisson grillé citronné, jus de bissap sans sucre ajouté.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">Consulter une nutritionniste</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TÉMOIGNAGES
+    ========================================================== -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Témoignages</span>
+          <h2>Ce que nos patients disent de nous</h2>
+        </div>
+
+        <div class="testimonial-slider">
+          <button class="slider-btn slider-prev" id="sliderPrev" aria-label="Témoignage précédent">‹</button>
+
+          <div class="testimonial-track-wrapper">
+            <div class="testimonial-track" id="testimonialTrack">
+
+              <article class="testimonial-card">
+                <p class="testimonial-text">« L'équipe de SUNU DJAM m'a suivi avec une vraie attention. J'ai enfin trouvé un suivi nutritionnel qui fonctionne pour moi. »</p>
+                <div class="testimonial-author">
+                  <img src="https://loremflickr.com/80/80/portrait,woman,africa" alt="Portrait d'Aïssatou Diop">
+                  <div>
+                    <strong>Aïssatou Diop</strong>
+                    <span>Patiente depuis 2 ans</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="testimonial-card">
+                <p class="testimonial-text">« Grâce au soutien psychologique, j'ai retrouvé confiance en moi. Une écoute sans jugement, vraiment précieuse. »</p>
+                <div class="testimonial-author">
+                  <img src="https://loremflickr.com/80/80/portrait,man,africa" alt="Portrait de Moussa Fall">
+                  <div>
+                    <strong>Moussa Fall</strong>
+                    <span>Patient depuis 1 an</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="testimonial-card">
+                <p class="testimonial-text">« Toute ma famille est suivie ici. Les rendez-vous sont simples à prendre et les médecins sont très professionnels. »</p>
+                <div class="testimonial-author">
+                  <img src="https://loremflickr.com/80/80/portrait,woman,family" alt="Portrait de Fatou Ndiaye">
+                  <div>
+                    <strong>Fatou Ndiaye</strong>
+                    <span>Patiente depuis 3 ans</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="testimonial-card">
+                <p class="testimonial-text">« Le programme sportif personnalisé m'a aidé à reprendre une activité physique sans me blesser. Merci à toute l'équipe ! »</p>
+                <div class="testimonial-author">
+                  <img src="https://loremflickr.com/80/80/portrait,man,sport" alt="Portrait d'Ibrahima Sarr">
+                  <div>
+                    <strong>Ibrahima Sarr</strong>
+                    <span>Patient depuis 6 mois</span>
+                  </div>
+                </div>
+              </article>
+
+            </div>
+          </div>
+
+          <button class="slider-btn slider-next" id="sliderNext" aria-label="Témoignage suivant">›</button>
+        </div>
+
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FAQ
+    ========================================================== -->
+    <section class="section faq" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Questions fréquentes</span>
+          <h2>Vous avez des questions ? Nous avons des réponses</h2>
+        </div>
+
+        <div class="faq-list">
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Comment prendre rendez-vous avec un médecin ?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Vous pouvez prendre rendez-vous directement via notre formulaire de contact, en précisant le service souhaité. Notre équipe vous recontacte sous 24h.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Mes données médicales sont-elles confidentielles ?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Oui. Toutes vos informations sont protégées et ne sont jamais partagées sans votre consentement, conformément au secret médical.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Proposez-vous des consultations pour les enfants ?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Oui, nos services couvrent toute la famille, des plus jeunes aux plus âgés, avec des professionnels adaptés à chaque âge.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Puis-je consulter une nutritionniste sans ordonnance ?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Aucune ordonnance n'est nécessaire pour consulter nos nutritionnistes. Vous pouvez prendre rendez-vous directement.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Comment se déroule un suivi psychologique ?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Un premier échange permet de comprendre vos besoins, puis un parcours d'accompagnement personnalisé est mis en place, à votre rythme.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT
+    ========================================================== -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+
+        <div class="contact-info">
+          <span class="eyebrow">Contact</span>
+          <h2>Parlons de votre santé</h2>
+          <p class="section-subtitle">Remplissez le formulaire ci-contre ou contactez-nous directement. Notre équipe vous répond rapidement.</p>
+
+          <ul class="contact-details">
+            <li>📍 Avenue Cheikh Anta Diop, Dakar, Sénégal</li>
+            <li>📞 +221 77 123 45 67</li>
+            <li>✉️ contact@sunudjam.sn</li>
+            <li>🕒 Lun – Sam : 8h00 – 19h00</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nom">Nom <span class="required">*</span></label>
+              <input type="text" id="nom" name="nom" placeholder="Diop">
+              <span class="error-message" id="error-nom"></span>
+            </div>
+            <div class="form-group">
+              <label for="prenom">Prénom <span class="required">*</span></label>
+              <input type="text" id="prenom" name="prenom" placeholder="Aïssatou">
+              <span class="error-message" id="error-prenom"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email <span class="required">*</span></label>
+              <input type="email" id="email" name="email" placeholder="exemple@email.com">
+              <span class="error-message" id="error-email"></span>
+            </div>
+            <div class="form-group">
+              <label for="telephone">Téléphone <span class="required">*</span></label>
+              <input type="tel" id="telephone" name="telephone" placeholder="77 123 45 67">
+              <span class="error-message" id="error-telephone"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="sujet">Sujet <span class="required">*</span></label>
+            <select id="sujet" name="sujet">
+              <option value="">Sélectionnez un sujet</option>
+              <option value="medecine-generale">Médecine générale</option>
+              <option value="nutrition">Nutrition</option>
+              <option value="psychologie">Psychologie</option>
+              <option value="sport">Sport</option>
+              <option value="bien-etre">Bien-être</option>
+              <option value="prevention">Prévention</option>
+              <option value="autre">Autre</option>
+            </select>
+            <span class="error-message" id="error-sujet"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message <span class="required">*</span></label>
+            <textarea id="message" name="message" rows="5" placeholder="Décrivez votre demande en quelques mots..."></textarea>
+            <span class="error-message" id="error-message-field"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block">Envoyer le message</button>
+
+          <p class="form-success" id="formSuccess" hidden>✅ Votre message a bien été envoyé. Nous vous répondrons rapidement !</p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <img src="images/logo.svg" alt="Logo SUNU DJAM" class="footer-logo">
+        <p>SUNU DJAM accompagne votre santé et votre bien-être avec professionnalisme, écoute et confidentialité.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Twitter / X">🐦</a>
+          <a href="#" aria-label="WhatsApp">💬</a>
+          <a href="#" aria-label="LinkedIn">💼</a>
+        </div>
+      </div>
+
+      <nav class="footer-links" aria-label="Liens utiles">
+        <h4>Liens utiles</h4>
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#articles">Articles</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-links" aria-label="Nos services">
+        <h4>Nos services</h4>
+        <ul>
+          <li><a href="#services">Médecine générale</a></li>
+          <li><a href="#services">Nutrition</a></li>
+          <li><a href="#services">Psychologie</a></li>
+          <li><a href="#services">Sport</a></li>
+          <li><a href="#services">Prévention</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li>Avenue Cheikh Anta Diop, Dakar</li>
+          <li>+221 77 123 45 67</li>
+          <li>contact@sunudjam.sn</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="currentYear"></span> SUNU DJAM. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- Bouton retour en haut -->
+  <button id="backToTop" class="back-to-top" aria-label="Retour en haut de la page">↑</button>
+
+  <!-- Script principal -->
+  <script src="js/main.js"></script>
+</body>
+</html>

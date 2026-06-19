@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" class="hero-illustration-svg" role="img" aria-label="Illustration d'un professionnel de santé avec une famille">
+  <!-- Fond circulaire doux -->
+  <circle cx="300" cy="260" r="230" fill="#EAF7F0"/>
+  <circle cx="300" cy="260" r="230" fill="url(#grad-bg)" opacity="0.5"/>
+  <defs>
+    <linearGradient id="grad-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D8F0E6"/>
+      <stop offset="100%" stop-color="#D9EEF7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ligne de battement de coeur en arc de cercle -->
+  <path d="M70 320 H160 L185 270 L215 360 L245 230 L270 320 H470" fill="none" stroke="#2BA9C2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+
+  <!-- Personnage : soignant(e) -->
+  <g transform="translate(170,90)">
+    <!-- Blouse -->
+    <rect x="20" y="120" width="140" height="180" rx="40" fill="#FFFFFF" stroke="#1E8A5F" stroke-width="4"/>
+    <!-- Col -->
+    <path d="M70 120 L90 150 L110 120" fill="none" stroke="#1E8A5F" stroke-width="4"/>
+    <!-- Tête -->
+    <circle cx="90" cy="80" r="48" fill="#C98A5E"/>
+    <!-- Cheveux -->
+    <path d="M44 70 a46 46 0 0 1 92 0 q0 -28 -46 -30 q-46 2 -46 30 z" fill="#2B2620"/>
+    <!-- Sourire -->
+    <path d="M70 96 q20 16 40 0" stroke="#3A2417" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- Stéthoscope -->
+    <path d="M55 150 q0 50 35 50 q35 0 35 -50" fill="none" stroke="#2BA9C2" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="90" cy="205" r="10" fill="#2BA9C2"/>
+    <!-- Croix médicale sur la blouse -->
+    <rect x="80" y="200" width="20" height="6" fill="#1E8A5F"/>
+    <rect x="87" y="193" width="6" height="20" fill="#1E8A5F"/>
+  </g>
+
+  <!-- Personnage : maman -->
+  <g transform="translate(330,140)">
+    <rect x="0" y="90" width="100" height="140" rx="36" fill="#1E8A5F"/>
+    <circle cx="50" cy="55" r="38" fill="#8C5A3A"/>
+    <path d="M16 50 a34 34 0 0 1 68 0 q0 -22 -34 -24 q-34 2 -34 24 z" fill="#1B1410"/>
+    <path d="M36 65 q14 12 28 0" stroke="#2A1B12" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Personnage : enfant -->
+  <g transform="translate(390,260)">
+    <rect x="0" y="60" width="64" height="90" rx="26" fill="#2BA9C2"/>
+    <circle cx="32" cy="35" r="26" fill="#C98A5E"/>
+    <path d="M10 32 a22 22 0 0 1 44 0 q0 -14 -22 -16 q-22 2 -22 16 z" fill="#2B2620"/>
+    <path d="M22 42 q10 8 20 0" stroke="#3A2417" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Feuilles décoratives (bien-être / nature) -->
+  <g opacity="0.8">
+    <path d="M60 420 q40 -40 90 -10 q-40 40 -90 10 z" fill="#8FD9B6"/>
+    <path d="M460 420 q-40 -40 -90 -10 q40 40 90 10 z" fill="#9FE0CF"/>
+  </g>
+
+  <!-- Petite croix santé flottante -->
+  <g transform="translate(110,260)">
+    <circle cx="0" cy="0" r="22" fill="#FFFFFF" stroke="#1E8A5F" stroke-width="3"/>
+    <rect x="-3" y="-11" width="6" height="22" fill="#1E8A5F"/>
+    <rect x="-11" y="-3" width="22" height="6" fill="#1E8A5F"/>
+  </g>
+
+  <!-- Coeur flottant -->
+  <g transform="translate(450,150)">
+    <path d="M0 8 C0 -6 -18 -6 -18 8 C-18 18 0 30 0 30 C0 30 18 18 18 8 C18 -6 0 -6 0 8 Z" fill="#E8728C" opacity="0.85"/>
+  </g>
+</svg>

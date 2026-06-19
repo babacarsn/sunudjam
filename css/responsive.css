@@ -1,0 +1,228 @@
+/* =====================================================================
+   SUNU DJAM — responsive.css
+   Media queries : adaptation tablette et mobile
+   ===================================================================== */
+
+/* ---------------------------------------------------------------------
+   GRAND ÉCRAN / DESKTOP RÉDUIT (≤ 1100px)
+--------------------------------------------------------------------- */
+@media (max-width: 1100px) {
+  .hero-inner {
+    gap: 30px;
+  }
+  .why-grid,
+  .services-grid,
+  .articles-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------------------------------------------------------------------
+   TABLETTE (≤ 900px)
+--------------------------------------------------------------------- */
+@media (max-width: 900px) {
+
+  .section {
+    padding: 64px 0;
+  }
+
+  /* --- Header / Navigation --- */
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 76px;
+    right: 0;
+    height: calc(100vh - 76px);
+    width: min(320px, 80vw);
+    background: var(--color-white);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 36px 30px;
+    gap: 28px;
+    box-shadow: -8px 0 30px rgba(0,0,0,0.08);
+    transform: translateX(100%);
+    transition: transform 0.35s ease;
+    z-index: 999;
+  }
+
+  .nav-menu.is-open {
+    transform: translateX(0);
+  }
+
+  .nav-menu ul {
+    flex-direction: column;
+    gap: 22px;
+    width: 100%;
+  }
+
+  .nav-cta {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* --- Hero --- */
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .hero-subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-buttons {
+    justify-content: center;
+  }
+  .hero-stats {
+    justify-content: center;
+  }
+  .hero-image {
+    order: -1;
+    margin-bottom: 10px;
+  }
+  .hero-illustration {
+    max-width: 340px;
+  }
+  .floating-card {
+    font-size: 0.75rem;
+    padding: 8px 12px;
+  }
+
+  /* --- Grilles --- */
+  .why-grid,
+  .services-grid,
+  .articles-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* --- Nutrition --- */
+  .nutrition-inner {
+    grid-template-columns: 1fr;
+  }
+  .nutrition-image {
+    order: -1;
+  }
+  .nutrition-image img {
+    max-height: 320px;
+  }
+
+  /* --- Contact --- */
+  .contact-inner {
+    grid-template-columns: 1fr;
+  }
+
+  /* --- Footer --- */
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+  }
+}
+
+/* ---------------------------------------------------------------------
+   MOBILE (≤ 600px)
+--------------------------------------------------------------------- */
+@media (max-width: 600px) {
+
+  .container {
+    padding: 0 18px;
+  }
+
+  .section-header {
+    margin-bottom: 38px;
+  }
+
+  h2 {
+    font-size: 1.7rem;
+  }
+
+  /* --- Header --- */
+  .header-inner {
+    height: 68px;
+  }
+  .logo-img {
+    height: 32px;
+  }
+
+  /* --- Hero --- */
+  .hero {
+    padding-top: 40px;
+  }
+  .hero-title {
+    font-size: 1.9rem;
+  }
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+  .hero-buttons .btn {
+    width: 100%;
+    justify-content: center;
+  }
+  .hero-stats {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .floating-card-1,
+  .floating-card-2 {
+    display: none;
+  }
+
+  /* --- Grilles : 1 colonne --- */
+  .why-grid,
+  .services-grid,
+  .articles-grid,
+  .nutrition-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+
+  /* --- Témoignages --- */
+  .testimonial-slider {
+    gap: 10px;
+  }
+  .testimonial-card {
+    padding: 28px 20px;
+  }
+  .slider-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 1.3rem;
+  }
+
+  /* --- Contact --- */
+  .contact-form {
+    padding: 26px 20px;
+  }
+
+  /* --- Bouton retour en haut --- */
+  .back-to-top {
+    width: 42px;
+    height: 42px;
+    bottom: 18px;
+    right: 18px;
+  }
+}
+
+/* ---------------------------------------------------------------------
+   TRÈS PETIT MOBILE (≤ 380px)
+--------------------------------------------------------------------- */
+@media (max-width: 380px) {
+  .hero-title {
+    font-size: 1.6rem;
+  }
+  .eyebrow {
+    font-size: 0.75rem;
+    padding: 5px 12px;
+  }
+  .btn-lg {
+    padding: 13px 22px;
+    font-size: 0.92rem;
+  }
+}
